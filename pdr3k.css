@@ -26,3 +26,9 @@
 .pdr3-works .gallery-link{grid-column:auto;grid-row:auto;aspect-ratio:1/1}
 .pdr3-works .gallery-link img{object-fit:contain;object-position:center}
 @media(max-width:740px){.pdr3-works .works{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+#pdr3-estimate .calc-options{margin-top:7px}
+.pdr3-actions .pdr3-copy-button.button{color:#151719;background:transparent;border-color:#959a98}
+.pdr3-actions .pdr3-copy-button.button:hover{background:#d9dad3}
+#feedback .review-copy{margin-block:0;font-size:clamp(17px,2.1vw,22px);color:var(--ink);font-weight:650}
+#feedback .review{min-height:145px}
+#feedback .review-controls button:focus-visible,#feedback .review-grid:focus-visible{outline:2px solid #a9c7ff;outline-offset:3px}
